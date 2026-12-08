@@ -4,7 +4,7 @@ const path = require("path");
 
 const sourceFolder = path.join(
   __dirname,
-  "../Candidate_Dossier"
+  "../Candidate_Dossier2"
 );
 
 const outputPath = path.join(
