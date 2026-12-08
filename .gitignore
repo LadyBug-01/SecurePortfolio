@@ -1,0 +1,10 @@
+node_modules/
+.env
+
+Candidate_Dossier/
+candidate-dossier-decrypted/
+
+candidate-key*.hex
+candidate-dossier*.enc
+candidate-dossier*.zip
+candidate-dossier-decrypted.zip
